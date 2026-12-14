@@ -1,0 +1,64 @@
+server:
+    port: 8080
+
+spring:
+    servlet:
+        multipart:
+            max-file-size: 10MB
+            max-request-size: 10MB
+    datasource:
+        # 1. 数据库连接 (使用 Docker 服务名)
+        driver-class-name: org.postgresql.Driver
+        url: jdbc:postgresql://localhost:5432/chefdb
+        username: chefadmin
+        password: ${POSTGRES_PASSWORD}
+
+    ai:
+#        ollama:
+#            base-url: http://chef-ollama:11434
+#            embedding:
+#                model: mxbai-embed-large
+#                options:
+#                    temperature: 0.7
+#            chat:
+#                model: llama3
+        openai:
+            base-url: https://dashscope.aliyuncs.com/compatible-mode
+            api-key: ${OPENAI_API_KEY}
+            chat:
+                options:
+                    model: qwen-turbo
+            embedding:
+                options:
+                    model: text-embedding-v3
+                    dimensions: 1024
+mybatis-plus:
+    mapper-locations: classpath*:/mapper/**/*.xml
+    type-aliases-package: com.chefbrain.modules
+    configuration:
+        map-underscore-to-camel-case: true
+        log-impl: org.apache.ibatis.logging.slf4j.Slf4jImpl
+    global-config:
+        db-config:
+            id-type: auto
+            logic-delete-field: deleted
+        banner: false
+
+# ---------------------------------------------------
+# 4. JWT (Spring Security) 自定义配置
+# ---------------------------------------------------
+jwt:
+    # 警告: 生产环境必须替换为一个超长且随机的 Base64 密钥
+    secret: ${JWT_SECRET}
+    # Token 有效期 (7天)
+    expiration-ms: 604800000
+
+minio:
+    endpoint: http://localhost:9000
+    access-key: minioadmin
+    secret-key: ${MINIO_ROOT_PASSWORD}
+    bucket-name: chef-brain
+    base-url: http://localhost:9000/chef-brain
+logging:
+    level:
+        root: INFO

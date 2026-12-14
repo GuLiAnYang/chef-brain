@@ -1,0 +1,40 @@
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+build/
+cmake-build-*/
+
+# 忽略环境变量文件
+.env
+config.private.py
+secrets.json
+
+# 忽略常见的数据集格式
+*.csv
+*.xlsx
+*.xls
+*.json
+*.sql
+*.sqlite
+*.db
+
+# 忽略专门的数据文件夹
+data/
+dataset/
+datasets/
+logs/
+*.log
+
+target/
+*.class
+*.jar
+*.war
+.gradle/
+
+.DS_Store
+Thumbs.db
+!init.sql
+!chef-brain-web/*.json
+!chef-brain-web/.vscode/extensions.json

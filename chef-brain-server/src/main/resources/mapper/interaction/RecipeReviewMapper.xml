@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.chefbrain.modules.interaction.mapper.RecipeReviewMapper">
+
+    <select id="selectAdminReviewPage" resultType="com.chefbrain.modules.interaction.dto.AdminReviewDto">
+        SELECT
+        r.review_id, r.score, r.comment, r.create_time,
+        u.user_id, u.username,
+        p.recipe_id, p.name as recipe_name
+        FROM
+        recipe_review r
+        JOIN
+        sys_user u ON r.user_id = u.user_id
+        JOIN
+        recipe p ON r.recipe_id = p.recipe_id
+        <where>
+            <if test="scoreLessThan != null">
+                AND r.score &lt; #{scoreLessThan}
+            </if>
+        </where>
+        ORDER BY
+        r.create_time DESC
+    </select>
+
+</mapper>
