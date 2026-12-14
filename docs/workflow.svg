@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 260" width="960" height="260" role="img" aria-label="Example of recipe retrieval and manual meal planning">
+<title>Example of recipe retrieval and manual meal planning</title>
+<defs>
+<linearGradient id="bg" x2="1" y2="1">
+<stop stop-color="#201e2a"/>
+<stop offset="1" stop-color="#44291f"/>
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="960" height="260" rx="20" fill="url(#bg)"/>
+<text x="160" y="43" fill="#f8fafc" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="600">Ingredients</text>
+<text x="160" y="230" fill="#c6d4e4" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="400">Tomatoes + eggs</text>
+<path d="M290 130h56m-10 -10l10 10 -10 10" fill="none" stroke="#ffb361" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="480" y="43" fill="#f8fafc" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="600">AI retrieval</text>
+<text x="480" y="230" fill="#c6d4e4" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="400">Up to 3 matches</text>
+<path d="M610 130h56m-10 -10l10 10 -10 10" fill="none" stroke="#ffb361" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="800" y="43" fill="#f8fafc" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="600">Weekly plan</text>
+<text x="800" y="230" fill="#c6d4e4" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="400">Monday lunch</text>
+<circle cx="124" cy="134" r="40" fill="#fa6246"/>
+<path d="M106 93l18 8 17 -11m-17 11 2 -22" fill="none" stroke="#a5e6a6" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M98 128q3 -14 14 -16" fill="none" stroke="#ffbfa6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="198" cy="135" rx="33" ry="45" fill="#fff0d8" transform="rotate(19 198 135)"/>
+<circle cx="195" cy="143" r="19" fill="#ffb361"/>
+<rect x="387" y="74" width="186" height="33" rx="8" fill="#443841"/>
+<circle cx="404" cy="90" r="6" fill="#ffb361"/>
+<rect x="421" y="87" width="130" height="6" rx="3" fill="#ffb361"/>
+<rect x="387" y="114" width="186" height="33" rx="8" fill="#443841"/>
+<circle cx="404" cy="130" r="6" fill="#a5e6a6"/>
+<rect x="421" y="127" width="99" height="6" rx="3" fill="#a5e6a6"/>
+<rect x="387" y="154" width="186" height="33" rx="8" fill="#443841"/>
+<circle cx="404" cy="170" r="6" fill="#dab6ff"/>
+<rect x="421" y="167" width="67" height="6" rx="3" fill="#dab6ff"/>
+<rect x="696" y="73" width="208" height="116" rx="12" fill="#fff7e5"/>
+<rect x="696" y="73" width="208" height="27" rx="8" fill="#ffb361"/>
+<rect x="707" y="109" width="22" height="20" rx="4" fill="#ee6941"/>
+<rect x="707" y="134" width="22" height="20" rx="4" fill="#e5dacc"/>
+<rect x="707" y="159" width="22" height="20" rx="4" fill="#e5dacc"/>
+<rect x="734" y="109" width="22" height="20" rx="4" fill="#e5dacc"/>
+<rect x="734" y="134" width="22" height="20" rx="4" fill="#e5dacc"/>
+<rect x="734" y="159" width="22" height="20" rx="4" fill="#e5dacc"/>
+<rect x="761" y="109" width="22" height="20" rx="4" fill="#e5dacc"/>
+<rect x="761" y="134" width="22" height="20" rx="4" fill="#e5dacc"/>
+<rect x="761" y="159" width="22" height="20" rx="4" fill="#e5dacc"/>
+<rect x="788" y="109" width="22" height="20" rx="4" fill="#e5dacc"/>
+<rect x="788" y="134" width="22" height="20" rx="4" fill="#e5dacc"/>
+<rect x="788" y="159" width="22" height="20" rx="4" fill="#e5dacc"/>
+<rect x="815" y="109" width="22" height="20" rx="4" fill="#e5dacc"/>
+<rect x="815" y="134" width="22" height="20" rx="4" fill="#e5dacc"/>
+<rect x="815" y="159" width="22" height="20" rx="4" fill="#e5dacc"/>
+<rect x="842" y="109" width="22" height="20" rx="4" fill="#e5dacc"/>
+<rect x="842" y="134" width="22" height="20" rx="4" fill="#e5dacc"/>
+<rect x="842" y="159" width="22" height="20" rx="4" fill="#e5dacc"/>
+<rect x="869" y="109" width="22" height="20" rx="4" fill="#e5dacc"/>
+<rect x="869" y="134" width="22" height="20" rx="4" fill="#e5dacc"/>
+<rect x="869" y="159" width="22" height="20" rx="4" fill="#e5dacc"/>
+</svg>
